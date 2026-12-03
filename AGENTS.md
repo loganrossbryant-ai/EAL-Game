@@ -1,5 +1,11 @@
 # EAL 2026–2027 — v8 game production rules (Codex repository)
 
+## Existing releases: preserve the approved build
+
+For a fix, port, or repackaging task, identify the latest teacher-approved build by release, path, and tag/commit or checksum. Open that build and inspect the real source and assets before editing. Use the game's original art, audio, scenes, mini-games, and progression; change only what the request requires. Treat “rebuild” as permission to change the implementation, not permission to lower quality or drop content. Keep the approved artifact untouched and produce a separate, versioned candidate.
+
+If the approved source or an asset is missing, identify the gap. Do not substitute placeholders or present a simplified prototype as the same release. Before calling the candidate final, compare it with the approved build and account for any differences in visuals, audio, and playable content. Record the exact artifact, hardware, opening route, and checks actually performed. For offline iPhone delivery, test the intended parent flow on a physical iPhone, then close and reopen the game in airplane mode; mark untested steps as unverified. If the teacher has selected local HTML via Sitecase, use that route rather than switching to hosting or requiring a VPN.
+
 ## Read first, every new or resumed game task
 
 Before modifying gameplay or generating assets, run `python3 scripts/restore_v6.py` from the repository root; the two approved v6 HTML files are reconstructed exactly from Git-stored parts, and their SHA-256 values are validated. Then inspect these repository references:
